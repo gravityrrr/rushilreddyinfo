@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import localFont from "next/font/local";
+import "./globals.css";
+import Dock from "@/components/ui/Dock";
+import PageTransition from "@/components/ui/PageTransition";
+import SmoothScroll from "@/components/ui/SmoothScroll";
+import CustomCursor from "@/components/ui/CustomCursor";
+
+const geistSans = localFont({
+  src: "./fonts/GeistVF.woff",
+  variable: "--font-geist-sans",
+  weight: "100 900",
+});
+const geistMono = localFont({
+  src: "./fonts/GeistMonoVF.woff",
+  variable: "--font-geist-mono",
+  weight: "100 900",
+});
+
+export const metadata: Metadata = {
+  title: "Rushil Ravi Reddy — Full-Stack Developer & AIML Student",
+  description: "Portfolio of Rushil Ravi Reddy — Full-Stack Developer, AIML undergraduate at RV University. Building products across web, mobile, and real-time systems.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        <SmoothScroll>
+          <CustomCursor />
+          <PageTransition>
+            {children}
+          </PageTransition>
+          <Dock />
+        </SmoothScroll>
+      </body>
+    </html>
+  );
+}
