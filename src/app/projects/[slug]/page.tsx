@@ -162,23 +162,20 @@ export default function ProjectDetail({ params }: { params: { slug: string } }) 
                     )}
 
                     {project.challengeImage ? (
-                        <div className="relative w-full h-[400px] rounded-2xl overflow-hidden border border-white/10 bg-neutral-900">
+                        <div className={`relative w-full rounded-2xl overflow-hidden border border-white/10 bg-neutral-900/50 ${project.category === "Mobile App" ? "aspect-[3/5] max-w-[320px] mx-auto" : "h-[400px]"}`}>
                             <Image
                                 src={project.challengeImage}
                                 alt="Challenge Context"
                                 fill
-                                className="object-cover"
+                                className={project.category === "Mobile App" ? "object-contain p-2" : "object-cover"}
                             />
                         </div>
                     ) : (
                         <MockupFrame glowColor={project.visuals?.colorTheme}>
                             <div className="relative w-full h-[400px] bg-neutral-900 rounded-lg overflow-hidden border border-white/10">
-                                <Image
-                                    src="/images/hp9.jpg"
-                                    alt="Legacy Interface Snapshot"
-                                    fill
-                                    className="object-cover"
-                                />
+                                <div className="w-full h-full bg-gradient-to-br from-neutral-800 to-neutral-900 flex items-center justify-center">
+                                    <span className="text-xs font-mono text-white/20 uppercase tracking-widest">Visual Preview</span>
+                                </div>
                             </div>
                         </MockupFrame>
                     )}
@@ -253,13 +250,13 @@ export default function ProjectDetail({ params }: { params: { slug: string } }) 
                                             )}
 
                                             {mod.image && (
-                                                <div className="w-full aspect-video rounded-lg border border-white/5 overflow-hidden relative bg-neutral-800">
+                                                <div className={`w-full rounded-lg border border-white/5 overflow-hidden relative bg-neutral-800/50 ${project.category === "Mobile App" ? "aspect-[3/5] max-w-[240px] mx-auto" : "aspect-video"}`}>
                                                     {mod.image.startsWith("/") ? (
                                                         <Image
                                                             src={mod.image}
                                                             alt={mod.title}
                                                             fill
-                                                            className="object-cover transition-transform duration-500 hover:scale-105"
+                                                            className={`transition-transform duration-500 hover:scale-105 ${project.category === "Mobile App" ? "object-contain p-1" : "object-cover"}`}
                                                         />
                                                     ) : (
                                                         <div className="w-full h-full bg-gradient-to-br from-neutral-800 to-neutral-700 flex items-center justify-center">
@@ -439,13 +436,13 @@ function ParallaxGallery({ slides }: { slides: { title: string, desc: string, im
             <div ref={scrollRef} className="w-full relative">
                 <motion.div style={{ x }} className="flex gap-8 px-6 md:px-24 w-max">
                     {slides.slice(0, 4).map((slide, i) => (
-                        <div key={i} className="relative w-[300px] md:w-[500px] aspect-[4/3] rounded-xl overflow-hidden bg-neutral-900 border border-white/10 group cursor-pointer" onClick={() => setShowGallery(true)}>
+                        <div key={i} className="relative w-[300px] md:w-[500px] aspect-[4/3] rounded-xl overflow-hidden bg-neutral-900/50 border border-white/10 group cursor-pointer" onClick={() => setShowGallery(true)}>
                             {slide.image ? (
                                 <Image
                                     src={slide.image}
                                     alt={slide.title}
                                     fill
-                                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                    className="object-contain transition-transform duration-700 group-hover:scale-105"
                                 />
                             ) : (
                                 <div className="absolute inset-0 bg-neutral-800/50 animate-pulse" />
@@ -499,14 +496,14 @@ function ParallaxGallery({ slides }: { slides: { title: string, desc: string, im
                                         initial={{ opacity: 0, y: 20 }}
                                         animate={{ opacity: 1, y: 0 }}
                                         transition={{ delay: i * 0.05 }}
-                                        className="relative aspect-video rounded-lg overflow-hidden border border-white/10 bg-neutral-900 group"
+                                        className="relative aspect-video rounded-lg overflow-hidden border border-white/10 bg-neutral-900/50 group"
                                     >
                                         {slide.image && (
                                             <Image
                                                 src={slide.image}
                                                 alt={slide.title}
                                                 fill
-                                                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                                className="object-contain transition-transform duration-500 group-hover:scale-105"
                                             />
                                         )}
                                         <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 to-transparent">

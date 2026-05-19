@@ -58,16 +58,16 @@ export default function Home() {
                 </motion.div>
 
                 {/* Draggable Chips */}
-                <DraggableChip constraintsRef={containerRef} label="AIML Major" className="top-[15%] left-[8%] md:left-[15%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="Full-Stack" className="top-[20%] right-[8%] md:right-[20%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="React" className="bottom-[30%] left-[5%] md:left-[20%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="Kotlin" className="bottom-[25%] right-[5%] md:right-[15%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="Next.js" className="top-[45%] left-[80%] md:left-[75%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="Python" className="top-[15%] left-[8%] md:left-[15%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="Java" className="top-[20%] right-[8%] md:right-[20%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="C" className="bottom-[30%] left-[5%] md:left-[20%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="React" className="bottom-[25%] right-[5%] md:right-[15%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="Kotlin" className="top-[45%] left-[80%] md:left-[75%]" initialPos={{ x: 0, y: 0 }} />
                 <DraggableChip constraintsRef={containerRef} label="Supabase" className="bottom-[40%] left-[10%] md:left-[30%]" initialPos={{ x: 0, y: 0 }} />
                 <DraggableChip constraintsRef={containerRef} label="TypeScript" className="top-[10%] left-[40%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="4 Projects" className="bottom-[15%] right-[30%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="RV University" className="top-[60%] right-[10%]" initialPos={{ x: 0, y: 0 }} />
-                <DraggableChip constraintsRef={containerRef} label="B.Tech (Hons)" className="top-[30%] left-[5%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="AIML Major" className="bottom-[15%] right-[30%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="Full-Stack" className="top-[60%] right-[10%]" initialPos={{ x: 0, y: 0 }} />
+                <DraggableChip constraintsRef={containerRef} label="Next.js" className="top-[30%] left-[5%]" initialPos={{ x: 0, y: 0 }} />
 
                 {/* Magnetic CTA */}
                 <div className="absolute bottom-24 md:bottom-24 z-30">

@@ -15,9 +15,9 @@ interface Project {
 }
 
 const PROJECTS: Project[] = [
-    { id: 1, title: "SKILL_CORE_OS", meta: "Assessment Platform", category: "Web Platform", slug: "skill-core-os" },
-    { id: 2, title: "Vantage", meta: "Android · Kotlin", category: "Mobile App", slug: "vantage" },
-    { id: 3, title: "Poker & Cabo", meta: "Real-Time Multiplayer", category: "Web Platform", slug: "poker-n-cabo" },
+    { id: 1, title: "SKILL_CORE_OS", meta: "Assessment Platform", category: "Web Platform", slug: "skill-core-os", image: "/images/skillcore1.png" },
+    { id: 2, title: "Vantage", meta: "Android · Kotlin", category: "Mobile App", slug: "vantage", image: "/images/rental1.png" },
+    { id: 3, title: "Poker & Cabo", meta: "Real-Time Multiplayer", category: "Web Platform", slug: "poker-n-cabo", image: "/images/poker1.png" },
     { id: 4, title: "Family Tree", meta: "SVG Visualization", category: "Web Platform", slug: "family-tree" },
 ];
 

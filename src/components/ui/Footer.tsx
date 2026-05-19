@@ -21,7 +21,7 @@ export default function Footer() {
                     <span className="text-neutral-500 font-mono text-xs uppercase tracking-widest block">Connect</span>
                     <nav className="flex flex-col space-y-3 text-neutral-400">
                         <a href="https://github.com/gravityrrr" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
-                        <a href="https://www.linkedin.com/in/rushilravireddy/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
+                        <a href="https://www.linkedin.com/in/rushil-reddy-5a9048373/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
                         <a href="mailto:rushilravireddy@gmail.com" className="hover:text-white transition-colors">Email</a>
                     </nav>
                 </div>

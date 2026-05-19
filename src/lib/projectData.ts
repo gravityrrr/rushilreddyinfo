@@ -78,9 +78,11 @@ export const skillCoreOS: Project = {
     role: "Full-Stack Developer",
     category: "Web Platform",
     tags: ["React", "TypeScript", "Supabase", "Custom CSS", "Vite"],
-    prototypeLink: "https://github.com/gravityrrr/agileg",
+    heroImage: "/images/skillcore1.png",
+    prototypeLink: "https://agileg.vercel.app/",
 
     challenge: "Traditional LMS platforms treat every user the same — generic and lifeless.",
+    challengeImage: "/images/skillcore2.png",
     challengeDetails: {
         heading: "The Generic LMS Problem",
         mainText: "Every learning management system looks the same — bland interfaces, no role distinction, and workflows that treat students, instructors, and admins as interchangeable. Assessment platforms should feel purposeful, not like an afterthought.",
@@ -105,11 +107,13 @@ export const skillCoreOS: Project = {
             {
                 title: "Student Dashboard",
                 icon: "Eye",
+                image: "/images/skillcore3.png",
                 desc: "Interactive assessment queue with status indicators, MCQ test-taking interface with instant scoring, complete score history, and performance analytics with pass/fail tracking."
             },
             {
                 title: "Instructor Dashboard",
                 icon: "Layers",
+                image: "/images/skillcore4.png",
                 desc: "Course management, assessment builder with question bank, 4-option MCQ authoring, student assignment workflows, live monitoring, and weak area detection across assessments."
             },
             {
@@ -164,7 +168,12 @@ export const skillCoreOS: Project = {
     visuals: {
         colorTheme: "#9d9bf2",
         heroMeshParams: "from-purple-900/40 via-background to-background",
-        gallery: []
+        gallery: [
+            { title: "Login & Role Selection", desc: "Command-center auth portal", image: "/images/skillcore1.png" },
+            { title: "Student Dashboard", desc: "Assessment queue and analytics", image: "/images/skillcore2.png" },
+            { title: "Instructor View", desc: "Course and assessment builder", image: "/images/skillcore3.png" },
+            { title: "Admin Console", desc: "Platform-wide management", image: "/images/skillcore4.png" }
+        ]
     }
 };
 
@@ -179,9 +188,11 @@ export const vantage: Project = {
     role: "Android Developer",
     category: "Mobile App",
     tags: ["Kotlin", "MVVM", "Supabase", "Material Design", "WorkManager"],
+    heroImage: "/images/rental1.png",
     prototypeLink: "https://github.com/gravityrrr/rentmade",
 
     challenge: "Landlords manage properties across scattered tools — spreadsheets, WhatsApp, and memory.",
+    challengeImage: "/images/rental2.png",
     challengeDetails: {
         heading: "The Landlord's Digital Gap",
         mainText: "Independent landlords manage properties across scattered tools — WhatsApp groups for tenant communication, spreadsheets for rent tracking, paper files for documents. There's no single source of truth for India's massive rental economy.",
@@ -205,14 +216,17 @@ export const vantage: Project = {
         modules: [
             {
                 title: "Property Portfolio",
+                image: "/images/rental3.png",
                 desc: "Full CRUD for properties with hero images, unit management (door numbers, floors, types), occupancy tracking, and revenue trend charts via MPAndroidChart."
             },
             {
                 title: "Tenant Lifecycle",
+                image: "/images/rental4.png",
                 desc: "Rich profiles with contact info, lease dates, payment status tracking (Paid/Pending/Overdue), document vault for Aadhar & leases, and one-tap call/WhatsApp/remind actions."
             },
             {
                 title: "Financial Ledger",
+                image: "/images/rental5.png",
                 desc: "Monthly line items for rent, water, electricity, and trash per tenant. Per-category payment recording, complete transaction history, and YTD revenue dashboard."
             },
             {
@@ -272,7 +286,14 @@ export const vantage: Project = {
     visuals: {
         colorTheme: "#D6B46D",
         heroMeshParams: "from-yellow-900/40 via-background to-background",
-        gallery: []
+        gallery: [
+            { title: "Dashboard", desc: "Revenue stats and portfolio overview", image: "/images/rental1.png" },
+            { title: "Property Cards", desc: "Portfolio management view", image: "/images/rental2.png" },
+            { title: "Tenant Details", desc: "Full tenant profile and billing", image: "/images/rental3.png" },
+            { title: "Payment Ledger", desc: "Monthly breakdown tracking", image: "/images/rental4.png" },
+            { title: "Settings", desc: "App preferences and customization", image: "/images/rental5.png" },
+            { title: "Calendar View", desc: "Rent due date calendar", image: "/images/rental6.png" }
+        ]
     }
 };
 
@@ -287,6 +308,7 @@ export const pokerNCabo: Project = {
     role: "Full-Stack Developer",
     category: "Web Platform",
     tags: ["React 19", "TypeScript", "Supabase Realtime", "Framer Motion", "Jotai"],
+    heroImage: "/images/poker1.png",
 
     challenge: "Real-time multiplayer games demand server-side trust and client-side speed simultaneously.",
     challengeDetails: {

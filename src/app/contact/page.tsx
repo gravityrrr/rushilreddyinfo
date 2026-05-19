@@ -2,7 +2,7 @@
 
 import Footer from "@/components/ui/Footer";
 import { motion } from "framer-motion";
-import { Mail, Github, Linkedin } from "lucide-react";
+import { Mail, Github, Linkedin, Phone } from "lucide-react";
 import InteractiveIcon from "@/components/ui/InteractiveIcon";
 
 export default function ContactPage() {
@@ -39,6 +39,14 @@ export default function ContactPage() {
                         isEmail={true}
                     />
 
+                    {/* Phone */}
+                    <InteractiveIcon
+                        icon={<Phone size={32} />}
+                        label="Phone"
+                        value="6362703819"
+                        href="tel:6362703819"
+                    />
+
                     {/* GitHub */}
                     <InteractiveIcon
                         icon={<Github size={32} />}
@@ -51,8 +59,8 @@ export default function ContactPage() {
                     <InteractiveIcon
                         icon={<Linkedin size={32} />}
                         label="LinkedIn"
-                        value="rushilravireddy"
-                        href="https://www.linkedin.com/in/rushilravireddy/"
+                        value="Rushil Reddy"
+                        href="https://www.linkedin.com/in/rushil-reddy-5a9048373/"
                     />
                 </motion.div>
             </section>
